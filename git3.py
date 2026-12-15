@@ -1,4 +1,5 @@
 # gittest pushing test
 # changing
 
-# understanding merge conflict
+# merging in conflict 1 ,writing own from it
+
